@@ -1,6 +1,0 @@
-EJEMPLOS DE LA CLASE 13 · CuentaBancaria y sus pruebas
-Autor: Luis Fernando Vera Jaimes
-
-Cree una carpeta con lib\junit-platform-console-standalone.jar (ver el LEEME del taller) y pruebe en consola:
-  javac -encoding UTF-8 -cp lib\junit-platform-console-standalone.jar -d out CuentaBancaria.java CuentaBancariaTest.java
-  java -jar lib\junit-platform-console-standalone.jar execute --class-path out --select-class CuentaBancariaTest --details=tree
