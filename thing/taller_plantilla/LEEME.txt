@@ -1,0 +1,28 @@
+TALLER 13 · PRUEBAS UNITARIAS CON JUNIT 5 · ESEIT 2026-2
+Autor: Luis Fernando Vera Jaimes
+
+Contenido
+  src\CalculadoraNotas.java        clase que se prueba (NO la modifique)
+  defectuosa\CalculadoraNotas.class  misma clase con 4 errores escondidos (ya compilada, para detectar errores sin verla)
+  test\CalculadoraNotasTest.java   SUS pruebas: complete las 14 y agregue 2 propias
+  probar.bat                       compila y ejecuta sus pruebas contra la versión CORRECTA
+  probar_defectuosa.bat            compila y ejecuta sus pruebas contra la versión DEFECTUOSA
+  lib\                             aquí va el archivo junit-platform-console-standalone.jar
+
+Antes de empezar (una sola vez)
+  1. Tenga instalado un JDK 17 o superior (compruebe con:  java -version  y  javac -version).
+  2. Descargue el ejecutor de JUnit 5 (un solo archivo .jar) desde Maven Central:
+       https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/1.10.2/junit-platform-console-standalone-1.10.2.jar
+     Guárdelo en la carpeta lib\ con el nombre exacto:  junit-platform-console-standalone.jar
+     (El docente puede entregarlo en una memoria USB si no hay internet.)
+
+Cómo trabajar
+  - Abra una consola (cmd) dentro de esta carpeta y ejecute probar.bat.
+     Al comienzo verá todas las pruebas en rojo con el mensaje "Pendiente": es normal.
+  - Complete una prueba, ejecute probar.bat, y repita.
+  - Cuando todas estén en verde, ejecute probar_defectuosa.bat: las pruebas que fallen son las que detectaron un error.
+
+Si usa un editor (VS Code con el paquete de extensiones para Java, IntelliJ IDEA o NetBeans)
+  puede ejecutar las pruebas con el botón del editor. Los .bat son la forma oficial de entrega.
+
+Entrega: Taller13_Apellido_Nombre.zip con src, test, el resultado de probar_defectuosa.bat y el reporte.

@@ -1,0 +1,1 @@
+Coloque aquí junit-platform-console-standalone.jar (ver LEEME.txt, paso 2).
